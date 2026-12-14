@@ -1,7 +1,8 @@
 ServerEvents.recipes(event => {
   const fluids = [
     'mekanismdieselgenerators:gas_oil',
-    'mekanismdieselgenerators:vacuum_gas_oil'
+    'mekanismdieselgenerators:vacuum_gas_oil',
+    'mekanismdieselgenerators:desalted_crude'
   ]
 
   // Single items → 1000 mB in / 1000 mB out
