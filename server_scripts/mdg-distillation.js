@@ -4,7 +4,7 @@ ServerEvents.recipes(event => {
   // Bottom → Top
   // ============================================
   event.recipes.tfmg.distillation(
-    Fluid.of('mekanismdieselgenerators:hot_crude', 1000),
+    Fluid.of('mekanismdieselgenerators:desalted_crude', 1000),
     [
       Fluid.of('mekanismdieselgenerators:atmospheric_residue', 250), // bottom
       Fluid.of('mekanismdieselgenerators:gas_oil', 220),
