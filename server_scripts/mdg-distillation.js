@@ -35,8 +35,8 @@ ServerEvents.recipes(event => {
   event.recipes.tfmg.distillation(
     Fluid.of('mekanismdieselgenerators:atmospheric_residue', 1000),
     [
-      Fluid.of('mekanismdieselgenerators:vacuum_residue', 350), // bottom
-      Fluid.of('mekanismdieselgenerators:heavy_fuel', 250),
+      Fluid.of('mekanismdieselgenerators:vacuum_residue', 150), // bottom
+      Fluid.of('mekanismdieselgenerators:heavy_fuel', 450),
       Fluid.of('mekanismdieselgenerators:vacuum_gas_oil', 250),
       Fluid.of('mekanismdieselgenerators:sour_gas', 150)        // top-ish / light byproduct
     ]
