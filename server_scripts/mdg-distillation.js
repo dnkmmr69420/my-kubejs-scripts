@@ -6,11 +6,11 @@ ServerEvents.recipes(event => {
   event.recipes.tfmg.distillation(
     Fluid.of('mekanismdieselgenerators:desalted_crude', 1000),
     [
-      Fluid.of('mekanismdieselgenerators:atmospheric_residue', 250), // bottom
+      Fluid.of('mekanismdieselgenerators:atmospheric_residue', 400), // bottom
       Fluid.of('mekanismdieselgenerators:gas_oil', 220),
       Fluid.of('mekanismdieselgenerators:kerosene', 180),
       Fluid.of('mekanismdieselgenerators:naphtha', 150),
-      Fluid.of('mekanismdieselgenerators:refinery_gas', 200)         // top (increased)
+      Fluid.of('mekanismdieselgenerators:refinery_gas', 500)         // top (increased)
     ]
   )
 
@@ -37,8 +37,8 @@ ServerEvents.recipes(event => {
     [
       Fluid.of('mekanismdieselgenerators:vacuum_residue', 150), // bottom
       Fluid.of('mekanismdieselgenerators:heavy_fuel', 450),
-      Fluid.of('mekanismdieselgenerators:vacuum_gas_oil', 250),
-      Fluid.of('mekanismdieselgenerators:sour_gas', 150)        // top-ish / light byproduct
+      Fluid.of('mekanismdieselgenerators:vacuum_gas_oil', 350),
+      Fluid.of('mekanismdieselgenerators:sour_gas', 500)        // top-ish / light byproduct
     ]
   )
 })
